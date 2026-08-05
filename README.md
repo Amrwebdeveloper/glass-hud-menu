@@ -6,6 +6,13 @@ A game-style main menu for the web. Glass HUD cards with chamfered corners, proc
 
 Built with Next.js, React Three Fiber, drei and GSAP.
 
+![The intro sequence: the wordmark assembles from its bevel layers, then lifts to the top and the cards arrive](docs/preview.gif)
+
+| | |
+|---|---|
+| ![The entrance gate](docs/gate.png) | ![The section board](docs/board.png) |
+| The entrance — and the user gesture the audio needs | Five cards, five procedural marks, one WebGL context |
+
 ## Run it
 
 ```bash
@@ -39,4 +46,6 @@ npm run dev
 
 ## Licence
 
-No licence file yet. Add one before reusing this in your own work.
+MIT — see [LICENSE](LICENSE).
+
+The typeface and the music track in `public/` are not covered by it; they are the demo's own assets. Swap them for your own before shipping.
